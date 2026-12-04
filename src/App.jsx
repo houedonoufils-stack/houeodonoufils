@@ -12,7 +12,7 @@ const routes = {
   "/conformite-ars": "ars",
   "/archives-ged": "archives",
   "/formations": "training",
-  "/sante": "health",
+  //"/sante": "health",
   "/faq": "faq",
   "/contact": "contact",
   "/mentions-legales": "legal",
@@ -559,7 +559,7 @@ function App() {
           <a href="/conformite-apdp" onClick={closeMenu}>Conformité APDP</a>
           <a href="/conformite-ars" onClick={closeMenu}>Conformité ARS</a>
           <a href="/formations" onClick={closeMenu}>Formations</a>
-          <a href="/sante" onClick={closeMenu}>Santé</a>
+          {/**<a href="/sante" onClick={closeMenu}>Santé</a>**/}
           <a href="/faq" onClick={closeMenu}>FAQ</a>
           <a href="/contact" onClick={closeMenu}>Contact</a>
         </nav>
@@ -1129,7 +1129,7 @@ function App() {
           <a href="/conformite-apdp">Conformité APDP</a>
           <a href="/conformite-ars">Conformité ARS</a>
           <a href="/formations">Formations</a>
-          <a href="/sante">Santé</a>
+          {/**<a href="/sante">Santé</a>**/}
           <a href="/contact">Contact</a>
           <a href="/faq">FAQ</a>
         </div>
