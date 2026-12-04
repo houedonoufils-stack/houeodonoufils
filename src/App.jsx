@@ -353,7 +353,7 @@ function Icon({ name }) {
 
 function HeroArtwork() {
   return (
-    <div className="hero-artwork">
+    <div className="hero-artwork hidden">
       <img
         src="/images/accueil-conformite-numerique.png"
         alt="Équipe travaillant sur la digitalisation, la protection des données et la conformité"
