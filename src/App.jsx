@@ -456,61 +456,91 @@ function App() {
     setMenuOpen(false);
   }
 
-  async function handleContactSubmit(event) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const formData = new FormData(form);
-    const payload = {
-      lastName: String(formData.get("lastName") ?? ""),
-      firstName: String(formData.get("firstName") ?? ""),
-      email: String(formData.get("email") ?? ""),
-      phone: String(formData.get("phone") ?? ""),
-      organization: String(formData.get("organization") ?? ""),
-      topic: String(formData.get("topic") ?? ""),
-      message: String(formData.get("message") ?? ""),
-    };
-    const apiBaseUrl =
-      import.meta.env.VITE_CONTACT_API_URL ||
-      (import.meta.env.DEV ? "http://localhost:5000" : window.location.origin);
 
-    setContactSubmission({ status: "sending", message: "Envoi en cours…" });
+async function handleContactSubmit(event) {
+  event.preventDefault();
 
-    try {
-      const response = await fetch(
-        `${apiBaseUrl.replace(/\/+$/, "")}/api/contact`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        },
-      );
-      const result = await response.json().catch(() => null);
+  const form = event.currentTarget;
+  const formData = new FormData(form);
 
-      if (!response.ok) {
-        setContactSubmission({
-          status: "error",
-          message:
-            typeof result?.message === "string"
-              ? result.message
-              : "L’envoi n’a pas abouti. Veuillez réessayer.",
-        });
-        return;
-      }
+  const payload = {
+    lastName: String(formData.get("lastName") ?? "").trim(),
+    firstName: String(formData.get("firstName") ?? "").trim(),
+    email: String(formData.get("email") ?? "").trim(),
+    phone: String(formData.get("phone") ?? "").trim(),
+    organization: String(formData.get("organization") ?? "").trim(),
+    topic: String(formData.get("topic") ?? "").trim(),
+    message: String(formData.get("message") ?? "").trim(),
+  };
 
-      form.reset();
-      setContactSubmission({
-        status: "success",
-        message: "Votre demande a été transmise à WhatsApp.",
-      });
-    } catch (error) {
-      console.error("Contact message request failed.", error);
-      setContactSubmission({
-        status: "error",
-        message:
-          "Le service d’envoi est momentanément inaccessible. Veuillez réessayer.",
-      });
-    }
+  // Numéro WhatsApp de HOUEDONOU & FILS
+  // Format international sans +, ni espace
+  const whatsappNumber = "22961614747";
+
+  // Construction du message WhatsApp
+  const whatsappMessage = `
+━━━━━━━━━━━━━━━━━━━━
+🏢 HOUEDONOU & FILS
+📩 NOUVELLE DEMANDE DE CONTACT
+━━━━━━━━━━━━━━━━━━━━
+
+👤 INFORMATIONS DU CONTACT
+
+• Nom : ${payload.lastName}
+• Prénom : ${payload.firstName}
+• Organisation : ${payload.organization || "Non renseignée"}
+
+📞 COORDONNÉES
+
+• Téléphone : ${payload.phone}
+• Adresse e-mail : ${payload.email}
+
+📌 OBJET DE LA DEMANDE
+
+${payload.topic}
+
+📝 MESSAGE DU CLIENT
+
+${payload.message}
+
+━━━━━━━━━━━━━━━━━━━━
+📍 Origine : Formulaire du site web
+🌐 Site : https://www.houedonou.com
+━━━━━━━━━━━━━━━━━━━━
+
+Message transmis depuis le formulaire de contact HOUEDONOU & FILS.
+  `.trim();
+
+  setContactSubmission({
+    status: "sending",
+    message: "Préparation de votre demande...",
+  });
+
+  try {
+    const whatsappUrl =
+      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+    setContactSubmission({
+      status: "success",
+      message:
+        "Votre demande est prête. WhatsApp vient de s'ouvrir. Cliquez sur Envoyer pour transmettre votre message.",
+    });
+
+    form.reset();
+
+  } catch (error) {
+    console.error("WhatsApp contact error:", error);
+
+    setContactSubmission({
+      status: "error",
+      message:
+        "Impossible d'ouvrir WhatsApp. Veuillez réessayer.",
+    });
   }
+}
+
 
   return (
     <div className="site">
