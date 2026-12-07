@@ -66,8 +66,8 @@ const legalPages = {
       {
         title: "Utilisation et transmission",
         paragraphs: [
-          `Lorsque vous envoyez le formulaire, les informations saisies sont transmises au serveur du site afin d’adresser votre demande par e-mail à ${contactEmail}. Le site ne les enregistre pas dans une base de données.`,
-          "La durée de conservation des messages reçus dans la messagerie de HOUEDONOU & FILS est à préciser par la structure.",
+          "Lorsque vous envoyez le formulaire, les informations saisies sont transmises au serveur du site, qui les envoie au numéro WhatsApp de HOUEDONOU & FILS via l’API officielle WhatsApp Business. Le site ne les enregistre pas dans une base de données. Meta et WhatsApp appliquent leurs propres conditions et règles de confidentialité.",
+          "La durée de conservation des messages reçus dans WhatsApp est à préciser par la structure.",
         ],
       },
       {
@@ -471,16 +471,7 @@ function App() {
     };
     const apiBaseUrl =
       import.meta.env.VITE_CONTACT_API_URL ||
-      (import.meta.env.DEV ? "http://localhost:5000" : "");
-
-    if (!apiBaseUrl) {
-      setContactSubmission({
-        status: "error",
-        message:
-          "L’envoi en ligne n’est pas encore configuré. Vous pouvez nous écrire directement à l’adresse indiquée ci-dessous.",
-      });
-      return;
-    }
+      (import.meta.env.DEV ? "http://localhost:5000" : window.location.origin);
 
     setContactSubmission({ status: "sending", message: "Envoi en cours…" });
 
@@ -509,13 +500,14 @@ function App() {
       form.reset();
       setContactSubmission({
         status: "success",
-        message: "Votre message a bien été envoyé à HOUEDONOU & FILS.",
+        message: "Votre demande a été transmise à WhatsApp.",
       });
-    } catch {
+    } catch (error) {
+      console.error("Contact message request failed.", error);
       setContactSubmission({
         status: "error",
         message:
-          "Le service d’envoi est momentanément inaccessible. Réessayez ou écrivez-nous directement à l’adresse indiquée ci-dessous.",
+          "Le service d’envoi est momentanément inaccessible. Veuillez réessayer.",
       });
     }
   }
@@ -1009,7 +1001,7 @@ function App() {
               <h2 id="contact-title">Écrire à HOUEDONOU &amp; FILS.</h2>
               <p>
                 Renseignez les champs ci-dessous pour envoyer directement votre
-                demande à HOUEDONOU &amp; FILS.
+                demande sur WhatsApp à HOUEDONOU &amp; FILS.
               </p>
               <address aria-label="Coordonnées de HOUEDONOU & FILS" className="contact-details">
                 <div>
@@ -1068,9 +1060,9 @@ function App() {
                 <textarea minLength={10} name="message" required rows={5} />
               </label>
               <p className="contact-form-note">
-                Votre demande sera transmise par e-mail à HOUEDONOU &amp; FILS.
-                Évitez d’inclure des données sensibles ou des pièces
-                confidentielles. En cas de difficulté, écrivez à{" "}
+                Votre demande sera envoyée par WhatsApp. Évitez d’inclure des
+                données sensibles ou des pièces confidentielles. En cas de
+                difficulté, écrivez à{" "}
                 <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
               </p>
               {contactSubmission.status !== "idle" && (
