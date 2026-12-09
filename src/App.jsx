@@ -29,7 +29,6 @@ const pageComponents = {
   legal: LegalInformationPage,
   privacy: LegalInformationPage,
   terms: LegalInformationPage,
-  sales: LegalInformationPage,
   cookies: LegalInformationPage,
 };
 

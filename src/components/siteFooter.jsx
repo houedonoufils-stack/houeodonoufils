@@ -37,7 +37,6 @@ function SiteFooter() {
         <a href="/mentions-legales">Mentions légales</a>
         <a href="/politique-confidentialite">Politique de confidentialité</a>
         <a href="/cgu">Conditions générales d’utilisation (CGU)</a>
-        <a href="/cgv">Conditions générales de vente (CGV)</a>
         <a href="/gestion-cookies">Gestion des cookies</a>
       </nav>
       <p className="footer-copyright">

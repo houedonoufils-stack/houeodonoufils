@@ -12,7 +12,6 @@ const routes = {
   "/mentions-legales": "legal",
   "/politique-confidentialite": "privacy",
   "/cgu": "terms",
-  "/cgv": "sales",
   "/gestion-cookies": "cookies",
 };
 

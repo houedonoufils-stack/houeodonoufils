@@ -76,56 +76,54 @@ export const legalPages = {
   terms: {
     title: "Conditions générales d’utilisation",
     intro:
-      "Les présentes informations concernent l’accès au site HOUEDONOU & FILS, qui présente les activités de la structure et permet de préparer une demande de contact.",
+      "Les présentes conditions encadrent l’accès au site www.houedonou.com et l’utilisation des informations relatives aux activités de HOUEDONOU & FILS.",
     sections: [
       {
-        title: "Utilisation du site",
+        title: "Objet du site",
         paragraphs: [
-          "L’utilisateur s’engage à utiliser le site conformément aux lois et règlements applicables et à ne pas perturber son fonctionnement.",
-          "Le site ne propose pas de création de compte ni de dépôt public de contenu.",
+          "Le site présente les expertises de HOUEDONOU & FILS en matière de conformité, de protection des données personnelles, d’archivage, de gestion électronique des documents, de lutte contre le blanchiment des capitaux et de formations professionnelles.",
+          "Il permet à l’utilisateur de découvrir les services proposés et de préparer une demande de contact. Il ne propose ni création de compte, ni paiement en ligne.",
         ],
       },
       {
-        title: "Contenus et disponibilité",
+        title: "Accès et utilisation",
         paragraphs: [
-          "Titularité des contenus, conditions de réutilisation, modalités de disponibilité du site et limites de responsabilité : À compléter par HOUEDONOU & FILS.",
+          "L’utilisateur s’engage à utiliser le site conformément aux lois applicables, à respecter les droits de HOUEDONOU & FILS et des tiers, et à ne pas tenter de perturber son fonctionnement.",
+          "HOUEDONOU & FILS s’efforce de maintenir l’accès au site et l’exactitude des informations publiées. Des erreurs, interruptions ou mises à jour peuvent toutefois intervenir.",
         ],
       },
       {
-        title: "Droit applicable",
+        title: "Demandes de contact",
         paragraphs: [
-          "Droit applicable et modalités de règlement des différends : À compléter par HOUEDONOU & FILS.",
-        ],
-      },
-    ],
-  },
-  sales: {
-    title: "Conditions générales de vente",
-    intro:
-      "Les informations commerciales ci-dessous restent à préciser par HOUEDONOU & FILS. Le site ne comporte pas de commande ni de paiement en ligne.",
-    sections: [
-      {
-        title: "Offres et tarifs",
-        paragraphs: [
-          "Le site présente des prestations et des formations. Les modalités de commande, la confirmation des disponibilités, les tarifs applicables et leur traitement fiscal sont à compléter et à confirmer avant tout engagement.",
+          "Les demandes envoyées depuis le formulaire sont transmises à HOUEDONOU & FILS pour traitement et prise de contact. Elles ne constituent ni devis automatique, ni engagement contractuel.",
+          `Pour toute demande relative au contenu du site, contactez ${contactEmail} ou le +229 01 6161 4747.`,
         ],
       },
       {
-        title: "Commande et paiement",
+        title: "Contenus et propriété intellectuelle",
         paragraphs: [
-          "Procédure de commande, moyens et échéances de paiement, conditions d’acceptation d’une commande : À compléter.",
+          "Les textes, éléments graphiques, logos, images et documents présents sur le site appartiennent à HOUEDONOU & FILS ou sont utilisés avec les autorisations nécessaires.",
+          "Toute reproduction, représentation ou réutilisation non autorisée du contenu du site peut être soumise aux règles applicables en matière de propriété intellectuelle.",
         ],
       },
       {
-        title: "Réalisation, annulation et réclamation",
+        title: "Responsabilité",
         paragraphs: [
-          "Modalités de réalisation des prestations et formations, règles d’annulation ou de report, remboursements et traitement des réclamations : À compléter.",
+          "Les contenus sont fournis à titre d’information générale. Leur utilisation ne remplace pas une analyse juridique, administrative ou technique adaptée à la situation de chaque organisation.",
+          "HOUEDONOU & FILS ne garantit pas que les informations publiées répondent à toutes les évolutions réglementaires et invite les utilisateurs à solliciter une prise en charge personnalisée.",
         ],
       },
       {
-        title: "Droit applicable",
+        title: "Données personnelles",
         paragraphs: [
-          "Droit applicable et modalités de règlement des différends commerciaux : À compléter par HOUEDONOU & FILS.",
+          "Les modalités de collecte, d’utilisation et de conservation des données saisies dans le formulaire sont détaillées dans la politique de confidentialité.",
+        ],
+      },
+      {
+        title: "Modifications et droit applicable",
+        paragraphs: [
+          "HOUEDONOU & FILS peut modifier les présentes conditions afin de tenir compte des évolutions du site ou des exigences applicables. Les utilisateurs sont invités à les consulter régulièrement.",
+          "Sauf disposition obligatoire contraire, les présentes conditions sont soumises aux règles applicables en République du Bénin.",
         ],
       },
     ],
