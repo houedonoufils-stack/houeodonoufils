@@ -1,0 +1,106 @@
+PROPOSITION RELATIVE AUX COOKIES ET TRACEURS
+HOUEDONOU & FILS — document de cadrage pour validation du client
+
+OBJET
+
+Ce document présente les constats réalisés dans le code source du site et les options de mesure publicitaire qui pourraient être étudiées. Il ne vaut ni décision d'installation ni avis juridique. Aucun nouvel outil ne sera intégré avant validation du client.
+
+IDENTIFICATION DE L'ÉDITEUR
+
+Informations communiquées pour identifier l'éditeur du site ; à confirmer par HOUEDONOU & FILS avant diffusion :
+
+Dénomination : HOUEDONOU & FILS
+Forme juridique : SARL
+Capital social : 1 000 000 FCFA
+Siège social : Lot 147 Foun-Foun Sodji, Porto-Novo, République du Bénin
+RCCM : RB/PNO/24 B 5316 du 17/05/2024
+IFU : 320 265 9045 743
+Téléphone : +229 01 6161 4747
+Directeur de la publication : M. GBENOU Habib Isaac, Directeur Général
+Contact du directeur de la publication : houedonou.fils@gmail.com
+
+1. CONSTAT SUR LE SITE ACTUEL
+
+L'examen du code source du projet montre que :
+
+- Aucun outil d'analyse d'audience ou de publicité n'est actuellement configuré dans le code : aucun Google Analytics, Google Ads, Meta Pixel, LinkedIn Insight Tag, HubSpot ou gestionnaire de consentement n'a été identifié.
+- Aucun usage applicatif de document.cookie, localStorage ou sessionStorage n'a été identifié.
+- Le site est un site de présentation et de contact. Le code examiné ne montre pas de compte utilisateur, d'espace connecté, de panier ou de paiement en ligne.
+- Les liens Facebook et LinkedIn présents dans le pied de page sont des liens sortants. Ils ne constituent pas des pixels publicitaires intégrés au site.
+- Le formulaire de contact prépare l'ouverture de WhatsApp pour que le visiteur puisse transmettre son message. Cette fonction ne constitue pas, à elle seule, un outil de suivi publicitaire du site.
+- La page « Gestion des cookies » indique actuellement qu'aucun outil de mesure d'audience ou de publicité n'est configuré.
+
+Ces constats portent sur le code source du projet. Les éventuels mécanismes propres à l'hébergeur ou à des services externes doivent être vérifiés séparément sur le site effectivement déployé.
+
+POINT À CONFIRMER AVANT INSTALLATION
+
+Les informations communiquées identifient le site comme www.sedjro.africa, tandis que le texte préparé par le formulaire de contact dans le code source mentionne https://www.houedonou.com. Confirmer le domaine officiel à utiliser pour le site et les campagnes avant toute installation de traceurs et avant la diffusion de documents juridiques.
+
+2. PERTINENCE DES COOKIES POUR LE PROJET
+
+Les cookies ne sont pas nécessaires au référencement naturel (SEO) et ne font pas directement progresser un site dans les résultats de recherche. Leur intérêt éventuel ici serait de mesurer des campagnes publicitaires, d'en attribuer les résultats ou, si le client le souhaite, de créer des audiences de reciblage.
+
+En l'absence de compte, de panier, de paiement ou d'un autre besoin fonctionnel identifié dans le code, aucun cookie technique applicatif particulier ne paraît nécessaire à ce stade. Il n'est donc pas recommandé d'ajouter des cookies sans finalité précise.
+
+Le document de politique de cookies fourni en référence mentionne notamment JSESSIONID, Google Analytics, HubSpot, Facebook, LinkedIn et YouTube. Leur présence dans ce document ne prouve pas qu'ils sont utilisés par le site actuel. Plusieurs de ces outils ne sont pas présents dans le code examiné ; ils ne doivent pas être déclarés comme actifs sans installation et vérification. Le document contient par ailleurs des indications contradictoires sur l'utilisation de cookies de réseaux sociaux et des références à actualiser.
+
+3. OPTIONS À SOUMETTRE À LA DÉCISION DU CLIENT
+
+A. Mesure des campagnes LinkedIn — option à privilégier si des campagnes LinkedIn sont prévues
+
+Outil envisagé : LinkedIn Insight Tag.
+Finalité : mesurer les visites ou conversions attribuables aux campagnes LinkedIn et, si souhaité, créer des audiences de reciblage.
+À retenir : pertinent uniquement si le client prévoit d'utiliser LinkedIn Ads et valide cette mesure.
+
+B. Mesure des campagnes Facebook et Instagram — option conditionnelle
+
+Outil envisagé : Meta Pixel.
+Finalité : mesurer les conversions attribuables aux campagnes Facebook ou Instagram et, si souhaité, créer des audiences de reciblage.
+À retenir : à envisager uniquement si ces plateformes sont utilisées pour des campagnes publicitaires.
+
+C. Mesure des campagnes Google Ads — option conditionnelle
+
+Outil envisagé : balise de conversion Google Ads, selon la configuration de campagne retenue.
+Finalité : mesurer les demandes provenant de campagnes Google Ads.
+À retenir : à installer uniquement si le client achète effectivement des annonces Google. Cet outil n'est pas requis pour le SEO naturel.
+
+D. Mesure générale de l'audience — option distincte
+
+Un outil d'audience pourrait être étudié si le client souhaite connaître la fréquentation et les pages consultées, indépendamment des campagnes publicitaires. Il conviendra de choisir un seul outil adapté au besoin et de valider sa configuration et son régime de consentement avant installation.
+
+4. RECOMMANDATION
+
+Ne rien ajouter tant que les canaux publicitaires ne sont pas décidés. Si le client confirme des campagnes, commencer par l'outil correspondant au canal réellement utilisé plutôt que d'installer simultanément tous les pixels :
+
+- LinkedIn Ads : étudier LinkedIn Insight Tag en priorité pour une activité de services destinée aux organisations.
+- Facebook/Instagram Ads : ajouter Meta Pixel seulement si ces campagnes sont prévues.
+- Google Ads : ajouter la mesure de conversion Google Ads seulement si des annonces sont achetées.
+
+La conversion à mesurer devra être définie avant l'installation (par exemple, une demande de contact ou une action d'ouverture de WhatsApp). Le suivi devra correspondre à un événement réellement présent et vérifiable dans le site.
+
+5. CONDITIONS PRÉALABLES À TOUTE INSTALLATION
+
+- Obtenir l'accord du client sur les plateformes publicitaires, les finalités de mesure et, le cas échéant, le reciblage.
+- Vérifier les règles applicables aux visiteurs ciblés et au lieu d'établissement de l'organisation.
+- Si le consentement est requis, mettre en place une gestion de consentement avant de charger les traceurs concernés, avec un choix compréhensible et un moyen de modifier ou retirer son choix.
+- Après installation, vérifier les traceurs réellement déposés, leurs noms, leurs durées, leurs domaines et les données transmises ; ne pas reprendre des noms ou durées génériques sans vérification.
+- Mettre à jour la politique de cookies et les informations de confidentialité pour refléter uniquement la configuration effectivement déployée.
+
+DÉCISION DU CLIENT
+
+Campagnes envisagées (cocher les options confirmées) :
+
+[ ] LinkedIn Ads
+[ ] Facebook / Instagram Ads
+[ ] Google Ads
+[ ] Mesure générale de l'audience
+[ ] Aucune installation pour le moment
+
+Objectif de conversion à mesurer :
+..............................................................................
+
+Marchés ou pays visés :
+..............................................................................
+
+Validation / commentaires :
+..............................................................................

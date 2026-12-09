@@ -9,16 +9,26 @@ export const legalPages = {
       {
         title: "Éditeur du site",
         paragraphs: [
-          "HOUEDONOU & FILS — structure éditrice du site.",
-          "Adresse du siège : Lot 47 Akonaboè, Porto-Novo, entre la place de l’Unité et le commissariat du 5e arrondissement.",
-          "Responsable de la publication : GBENOU HABIB TODEGNON ISAAC MAWUNAN.",
+          "Le site www.houedonou.com est édité par HOUEDONOU & FILS.",
+          "HOUEDONOU & FILS, société à responsabilité limitée (SARL).",
+          "Capital social : 1 000 000 FCFA.",
+          "Siège social : Lot 147 Foun-Foun Sodji, Porto-Novo, République du Bénin.",
+          "Numéro RCCM : RB/PNO/24 B 5316 du 17/05/2024.",
+          "Numéro IFU : 320 265 9045 743.",
+        ],
+      },
+      {
+        title: "Directeur de la publication",
+        paragraphs: [
+          "Le directeur de la publication est M. GBENOU Habib Isaac, en qualité de Directeur Général.",
+          `Il peut être joint à ${contactEmail}.`,
         ],
       },
       {
         title: "Contact",
         paragraphs: [
           `E-mail : ${contactEmail}`,
-          "Téléphone : 0161614747",
+          "Téléphone : +229 01 6161 4747",
         ],
       },
       {
